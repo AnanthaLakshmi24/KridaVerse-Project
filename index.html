@@ -27,11 +27,11 @@
 
         <div class="navbar-section navbar-center">
             <div class="nav-links">
-                <a href="../home/index.html">Home</a>
-                <a href="../Registration/registration.html">Registration</a>
-                <a href="../Schedules/Schedules_dyn.html">Schedule</a>
-                <a href="../Live_scores/live_score_graph.html">Live Score</a>
-                <a href="../ContactUs/contactus.html">Contact Us</a>
+                <a href="/">Home</a>
+                <a href="/Registration/registration.html">Registration</a>
+                <a href="/Schedules/Schedules_dyn.html">Schedule</a>
+                <a href="/Live_scores/live_score_graph.html">Live Score</a>
+                <a href="/ContactUs/contactus.html">Contact Us</a>
             </div>
         </div>
 
@@ -61,7 +61,7 @@
     <div>
         <div class="section-container">
             <div class="section-image">
-                <img src="ground1.jpg" alt="Outdoor Practice Area">
+                <img src="Ground1.jpg" alt="Outdoor Practice Area">
             </div>
             <div class="text-section">
                 <h2>Outdoor Practice Facilities</h2>
@@ -215,6 +215,10 @@
                 }
             });
         });
+
+        app.get('/', (req, res) => {
+  res.sendFile(__dirname + '/index.html');
+});
     </script>
 </body>
 </html>
